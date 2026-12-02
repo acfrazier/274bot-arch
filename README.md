@@ -1,3 +1,6 @@
+# This repository is retired
+`274bot-arch` has been retired as of `dev` commit `7de02d9d1c47811e684933ae9ec513ed158c8eba` on 2026-12-01, and this repository is now read-only for historical versions of `274bot` which depend on its existence. No further improvements or revisions will land here.
+
 # 274bot-arch
 
 Operator-owned architecture checker and protected rules for 274bot.
